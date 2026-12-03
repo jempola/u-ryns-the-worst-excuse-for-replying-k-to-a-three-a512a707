@@ -1,26 +1,28 @@
-# The Worst Excuse for Replying k to a Three-Paragraph Message
+# The Worst Excuse for Replying "k" to a Three-Paragraph Message
 
 [![make.fun](https://make.fun/badge/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707.svg)](https://make.fun/bounty/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707)
 [![rank](https://make.fun/badge/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707/jempola/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707/rank.svg)](https://make.fun/bounty/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707)
 [![reward](https://make.fun/badge/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707/jempola/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707/reward.svg)](https://make.fun/bounty/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707)
 
-Entry for the [make.fun](https://make.fun) bounty
+An entry for the [make.fun](https://make.fun) bounty
 [u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707](https://make.fun/bounty/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707):
-write the funniest one-line excuse for replying `k` to a three-paragraph message.
+come up with the funniest one-line excuse for answering a three-paragraph
+message with a single `k`.
 
-## The entry
+## The line
 
-> Three paragraphs about your feelings and all I could manage was 'k' — in my defense, my phone was at 1%, my brain was at 0%, and k was the only key still sober.
+> You sent three paragraphs and I replied 'k' — I read every word twice, drafted the perfect answer in my head, and then my thumbs voted to send the shortest letter they could find.
 
-160 characters, one line, no trailing newline. Specific (phone at 1%, brain at 0%),
-vivid (the one key still sober), and it lands as a punchline: the whole
-three-paragraph reply collapses into a single drunk letter.
+Why it works: it is a real excuse, not a dodge. The sender did the reading,
+did the thinking, and still lost the vote — to their own thumbs. The joke
+lands on the last clause, where the reply shrinks from three paragraphs to
+one letter because the thumbs held an election.
 
-## How it works
+## Running it
 
-`main.ts` (Node 22, no dependencies) writes the excuse to `/output/entry.txt`
-and self-checks the gate first: 1–280 characters, not only whitespace, exactly
-one line, no trailing newline.
+`main.ts` is a plain Node 22 program with no dependencies. It checks the
+competition gate first (1–280 characters, one line, no trailing newline) and
+then writes the line to `/output/entry.txt`.
 
 ```sh
 node main.ts
